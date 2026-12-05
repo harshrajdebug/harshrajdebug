@@ -1,7 +1,7 @@
 <br>
 
 <p align="center">
-  <img src="cat.svg" width="520" alt="A doodle of a cat wearing a small crown">
+  <img src="cat.png" width="520" alt="A doodle of a cat wearing a small crown">
 </p>
 
 <br>
