@@ -6,4 +6,4 @@
 
 <br>
 
-<p align="center">I fix bespoke, hand-reproduced, kind-tested, free-range Kubernetes bugs</p>
+<p align="center">I fix bugs. The cat supervises.</p>
