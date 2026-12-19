@@ -21,6 +21,10 @@ I've built a rough prototype for each one, and they've already turned up real pr
 
 I've also sent fixes to [KEDA](https://github.com/kedacore/keda/pulls?q=is%3Apr+author%3Aharshrajdebug), [Prowler](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3Aharshrajdebug), [Trivy](https://github.com/aquasecurity/trivy-checks/pulls?q=is%3Apr+author%3Aharshrajdebug), [KubeEdge](https://github.com/kubeedge/kubeedge/pulls?q=is%3Apr+author%3Aharshrajdebug) and [kgateway](https://github.com/kgateway-dev/kgateway/pulls?q=is%3Apr+author%3Aharshrajdebug).
 
+#### Rewarded by Google
+
+Both Kyverno fixes above were rewarded under Google's Open Source Patch Rewards program, and Google published the write-ups on its bughunters repo: [the MutatingPolicy webhook crash](https://github.com/google/bughunters/blob/main/patch-rewards-program/rewarded-patches/kyverno/598449395.md) and [the CLI skipping namespaced policies](https://github.com/google/bughunters/blob/main/patch-rewards-program/rewarded-patches/kyverno/598090534.md).
+
 #### Side projects
 
 - **[sigstore-guard](https://github.com/harshrajdebug/sigstore-guard)**, an admission webhook that won't let a pod in unless its images are signed by someone you trust
